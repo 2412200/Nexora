@@ -1,3 +1,9 @@
+## Hi my name is Abhishek Bhatt and I would like to say
+##AI is a rapidly growing technology and we all should use this opportunity to grow.
+##I would like to join the team as i am very enthusiastic in learning about AI
+## it would be great if you let an enthusiastic person join the team
+ 
+
 import pandas as pd
 import numpy as np
 
